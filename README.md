@@ -5,17 +5,6 @@
 I am passionate about ensuring that the integration of AI and robotics into production and society remains **safe, ethical, and free from misuse**.
 ---
 
-## 🎯 Looking for a Master's Thesis!
-
-*Available starting August/October 2026*
-
-I am currently seeking an exciting Master's Thesis position. I'd love to bring my computer science foundation and hands-on robotics experience to your team. I am particularly interested in:
-
-- 🧠 **Explainable AI (XAI)** in AI, robotics, or production environments.
-- 🤖 **Robotics of all kinds!** Give me ones with arms, mobile ones, or eight-legged spider Mars rovers! 
-
----
-
 ## ⚙️ What I Do & Study
 
 - 🎓 **M.Sc. Robotics & AI in Production** | *Hochschule Karlsruhe (HKA)* (Current)
